@@ -28,7 +28,7 @@ Players need to flip and match identical pairs of emojis. If the emojis match, t
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/MatchPairsGame.git
+git clone https://github.com/sharmajay37/MatchPairsGame.git
 ````
 
 ### 2. Open in Android Studio
